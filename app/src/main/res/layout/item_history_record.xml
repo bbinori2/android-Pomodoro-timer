@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- 第一行：輪次（左）＋狀態（右） -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- 換你寫 ③：輪次 tvRound
+             - 寬度 0dp + weight 1，16sp
+             - tools:text="第 2 輪" -->
+        <TextView
+            android:id="@+id/tvRound"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            tools:text="第 2 輪"
+            android:textSize="16sp"
+            android:layout_weight="1"/>
+
+        <!-- 換你寫 ④：狀態 tvStatus
+             - wrap_content，16sp、粗體
+             - tools:text="中斷"
+             - tools:textColor="@color/status_interrupted"（只在預覽看顏色） -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="中斷"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            tools:textColor="@color/status_interrupted"/>
+
+    </LinearLayout>
+
+    <!-- 換你寫 ⑤：時間細節 tvDetail
+         - wrap_content，14sp
+         - layout_marginTop="4dp"
+         - tools:text="設定 25 分鐘・實際 13 分 20 秒" -->
+    <TextView
+        android:id="@+id/tvDetail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="4dp"
+        tools:text="設定 25 分鐘・實際 13 分 20 秒"
+        android:textSize="14sp"/>
+
+    <!-- 分心次數：沒開偵測的紀錄會隱藏（gone），由 HistoryAdapter 控制 -->
+    <TextView
+        android:id="@+id/tvDistraction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:textSize="14sp"
+        android:visibility="gone"
+        tools:text="分心 2 次"
+        tools:visibility="visible" />
+
+</LinearLayout>

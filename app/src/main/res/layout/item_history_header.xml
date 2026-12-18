@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="20dp"
+    android:paddingBottom="8dp">
+
+    <!-- 換你寫 ①：日期 tvDate
+         - 寬度 0dp + layout_weight="1"（吃掉左邊空間，把統計推到右邊）
+         - 18sp、粗體
+         - tools:text="2026/11/23" -->
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="18sp"
+        tools:text="2026/11/23"
+        android:textStyle="bold"/>
+
+    <!-- 換你寫 ②：當天統計 tvDaySummary
+         - 寬高 wrap_content
+         - 14sp
+         - tools:text="完成 3 輪・75 分鐘" -->
+    <TextView
+        android:id="@+id/tvDaySummary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        tools:text="完成 3 輪・75 分鐘"/>
+
+</LinearLayout>

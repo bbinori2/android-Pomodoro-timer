@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#8FB3B6</color>
+    <color name="brand_on_primary">#0F2426</color>
+    <color name="app_background">#161514</color>
+
+    <color name="status_interrupted">#E57373</color>
+
+    <color name="phase_focus_bg">#2A1F1D</color>
+    <color name="phase_focus_text">#F0A193</color>
+    <color name="phase_rest_bg">#1B2620</color>
+    <color name="phase_rest_text">#8FCBA6</color>
+    <color name="phase_paused_bg">#222222</color>
+    <color name="phase_paused_text">#AAAAAA</color>
+</resources>

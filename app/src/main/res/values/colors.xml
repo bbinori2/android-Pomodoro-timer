@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 全 App 共用 -->
+    <color name="brand_primary">#4F6F73</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="app_background">#FAF8F6</color>
+
+    <!-- 紀錄畫面 -->
+    <color name="status_interrupted">#C0392B</color>
+    <color name="chart_bar">@color/brand_primary</color>
+
+    <!-- 倒數畫面：各階段的背景與階段文字 -->
+    <color name="phase_focus_bg">#FBEFEC</color>
+    <color name="phase_focus_text">#B5523F</color>
+    <color name="phase_rest_bg">#EDF5F0</color>
+    <color name="phase_rest_text">#3F7D5A</color>
+    <color name="phase_paused_bg">#F1F1F1</color>
+    <color name="phase_paused_text">#6B6B6B</color>
+</resources>

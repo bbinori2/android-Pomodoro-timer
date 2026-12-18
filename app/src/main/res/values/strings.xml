@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Pomodoro</string>
+    <string name="app_title">番茄鐘學習計時器</string>
+    <string name="label_minutes">專注分鐘數</string>
+    <string name="label_rest">休息分鐘數</string>
+    <string name="btn_start">開始</string>
+    <string name="btn_history">紀錄</string>
+    <string name="btn_exit">離開</string>
+    <string name="today_rounds">今日完成：%1$d 輪</string>
+    <string name="today_focus">今日專注：%1$d 分鐘</string>
+
+    <string name="phase_focus">專注中</string>
+    <string name="phase_rest">休息中</string>
+    <string name="round_format">第 %1$d 輪</string>
+    <string name="timer_hint">點擊畫面暫停／繼續，長按返回首頁</string>
+    <string name="phase_paused">已暫停</string>
+
+    <string name="history_title">學習紀錄</string>
+    <string name="history_empty">還沒有紀錄，完成一輪專注後會顯示在這裡</string>
+
+    <string name="header_summary">完成 %1$d 輪・%2$d 分鐘</string>
+    <string name="status_completed">完成</string>
+    <string name="status_interrupted">中斷</string>
+    <string name="record_detail">設定 %1$d 分鐘・實際 %2$d 分 %3$d 秒</string>
+
+    <string name="round_completed">第 %1$d 輪完成</string>
+    <string name="toast_status_changed">已改為「%1$s」</string>
+    <string name="chart_title">最近 7 天專注（分鐘）</string>
+
+    <string name="notif_channel_name">階段結束提醒</string>
+    <string name="notif_focus_done_title">第 %1$d 輪專注完成</string>
+    <string name="notif_focus_done_text">回到 App 開始休息</string>
+    <string name="notif_rest_done_title">休息結束</string>
+    <string name="notif_rest_done_text">回到 App 開始下一輪專注</string>
+
+    <string name="switch_focus_detection">鏡頭專注偵測</string>
+    <string name="focus_detection_hint">專注時用前鏡頭偵測分心，影像只在手機上分析，不會儲存或上傳</string>
+    <string name="toast_camera_denied">需要相機權限才能使用專注偵測</string>
+    <string name="toast_camera_denied_forever">請到「設定 > 應用程式 > Pomodoro > 權限」開啟相機</string>
+
+    <string name="distraction_count">分心 %1$d 次</string>
+    <string name="toast_camera_unavailable">鏡頭無法使用，這次不偵測分心</string>
+</resources>
